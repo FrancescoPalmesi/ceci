@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Lia - Amore Mio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Tela Inicial -->
+        <div id="start-screen" class="screen active">
+            <div class="ornate-frame">
+                <div class="frame-decoration top"></div>
+                <div class="frame-content">
+                    <h1 class="main-title">Para Lia</h1>
+                    <p class="subtitle">Amore Mio</p>
+                    <div class="decorative-line"></div>
+                    <p class="intro-text">Um labirinto de sentimentos e memórias</p>
+                    <button id="start-btn" class="elegant-btn">Começar</button>
+                </div>
+                <div class="frame-decoration bottom"></div>
+            </div>
+        </div>
+
+        <!-- Tela do Jogo de Fragmentos -->
+        <div id="game-screen" class="screen">
+            <div class="game-header">
+                <h2>Fragmentos do Sentimento</h2>
+                <p class="game-instruction">Toque nos fragmentos que aparecem na tela para coletá-los e formar uma mensagem completa.</p>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <p class="progress-text">Fragmentos: <span id="fragments-collected">0</span>/<span id="total-fragments">0</span></p>
+                </div>
+            </div>
+            <div id="game-area" class="game-area"></div>
+            <div id="message-display" class="message-display">
+                <button id="continue-btn" class="elegant-btn small">Continuar</button>
+            </div>
+            <button id="reset-btn" class="elegant-btn small">Novo Jogo</button>
+        </div>
+
+        <!-- Tela Final -->
+        <div id="end-screen" class="screen">
+            <div class="ornate-frame">
+                <div class="frame-decoration top"></div>
+                <div class="frame-content">
+                    <h1 class="main-title">Obrigado, Lia</h1>
+                    <div class="decorative-line"></div>
+                    <p class="message-text">Por existir de uma forma que transforma tudo ao redor.</p>
+                    <p class="message-text">Por me mostrar que alguns sentimentos não precisam de palavras.</p>
+                    <div class="heart-animation">💕</div>
+                    <button id="restart-btn" class="elegant-btn">Jogar Novamente</button>
+                </div>
+                <div class="frame-decoration bottom"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
